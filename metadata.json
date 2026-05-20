@@ -1,0 +1,6 @@
+{
+  "name": "Daily Prep Widget",
+  "description": "An interactive home screen quiz widget that rotates daily prep topics every 60 seconds with grading and tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
